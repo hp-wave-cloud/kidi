@@ -1,4 +1,4 @@
-# 🎨 Ascii-Pixel
+# Eye Of An Angle
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=Pixels+to+Characters;Colourful+ASCII+Animations;Every+Frame+Tells+a+Story!" alt="Animated typing banner" />
@@ -53,5 +53,5 @@ python ascii_video.py
 <p align="center">
   <i>Every pixel tells a story, one character at a time.</i>
   <br/><br/>
-  Made with ❤️ and Python
+  Made with ❤️(Love)
 </p>
